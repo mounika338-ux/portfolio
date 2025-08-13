@@ -19,6 +19,7 @@ a{
     top: 0;
     z-index: 1000;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    transform:scaleX();
 }
 
 .menu-bar{
@@ -26,6 +27,7 @@ a{
     list-style:none;
     display:flex;
     justify-content: space-around;
+    
 }
 .menu-bar li{
     font-size: 20px;
@@ -97,10 +99,6 @@ class for scroll
 .scroll-container{
     height: 100vh;
     overflow: scroll !important;
-}
-navbar:hover {
-  background-color: #e91e63;
-  color: white;
 }
 
 
